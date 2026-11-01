@@ -1,0 +1,1689 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Chandu Gantasala</title>
+    <meta
+      name="description"
+      content="Chandu Gantasala — Software Research Engineer: full-stack, AI & automation, UAV mission planning."
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+  </head>
+  <body>
+    <!-- ================= PAGE ================= -->
+    <div id="top" class="__variable_8adcd2 __variable_46451f min-h-screen bg-background font-sans antialiased">
+      <div hidden=""><!--$--><!--/$--></div>
+      <div class="relative flex min-h-screen flex-col bg-green-grid">
+        <header class="sticky top-0 z-50 w-full border-b border-border/50 bg-background/75 backdrop-blur-md">
+          <div
+            class="mx-auto flex h-14 w-full max-w-(--portfolio-content-width) items-center justify-between gap-4 px-5 sm:px-0"
+          >
+            <a class="font-mono text-lg font-bold tracking-tight text-foreground hover:opacity-80" href="#top">CG</a>
+            <div class="flex items-center gap-3 sm:gap-5">
+              <nav class="hidden items-center gap-4 text-sm font-medium sm:flex sm:gap-5">
+                <a class="transition-colors hover:text-foreground font-semibold text-foreground" href="#top">Home</a
+                ><a class="transition-colors hover:text-foreground text-secondary" href="#top">About</a
+                ><a class="transition-colors hover:text-foreground text-secondary" href="#projects">Projects</a>
+                <div class="relative">
+                  <button
+                    type="button"
+                    class="inline-flex items-center gap-1 text-sm text-secondary transition-colors hover:text-foreground"
+                    aria-expanded="false"
+                    aria-haspopup="menu"
+                    id="more-btn"
+                  >
+                    More<svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="1em"
+                      height="1em"
+                      fill="currentColor"
+                      viewBox="0 0 256 256"
+                      class="size-3.5 transition-transform"
+                    >
+                      <path
+                        d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"
+                      ></path>
+                    </svg>
+                  </button>
+                </div>
+              </nav>
+              <button
+                type="button"
+                aria-label="Open command palette"
+                class="hidden h-8 items-center gap-2 rounded-full border border-border bg-card/80 px-3 text-sm text-secondary shadow-sm transition-colors hover:border-foreground/20 hover:text-foreground sm:inline-flex"
+                title="Open command palette"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                  class="size-4"
+                >
+                  <path
+                    d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"
+                  ></path></svg
+                ><span class="hidden items-center gap-1 sm:inline-flex"
+                  ><kbd
+                    class="inline-flex h-5 min-w-5 items-center justify-center rounded border border-border bg-muted px-1 font-mono text-[10px]"
+                    >⌘</kbd
+                  ><kbd
+                    class="inline-flex h-5 min-w-5 items-center justify-center rounded border border-border bg-muted px-1 font-mono text-[10px]"
+                    >K</kbd
+                  ></span
+                >
+              </button>
+              <div class="hidden h-4 w-px bg-border sm:block"></div>
+              <button
+                type="button"
+                aria-label="Toggle theme"
+                class="inline-flex size-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:text-primary active:scale-95"
+                title="Toggle theme"
+                id="theme-toggle"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                  class="size-4"
+                >
+                  <path
+                    d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </header>
+        <div class="fixed inset-x-0 bottom-4 z-50 flex justify-center px-4 sm:hidden">
+          <div
+            draggable="false"
+            class="relative overflow-hidden border border-black/15 bg-white/35 backdrop-blur-md ring-1 ring-white/20 dark:border-white/20 dark:bg-black/30 dark:ring-white/10 p-1.5"
+            style="
+              border-radius: 9999px;
+              backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+              -webkit-backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+            "
+          >
+            <div class="relative z-10 h-full flex flex-row items-center gap-2">
+              <a
+                aria-label="Home"
+                class="inline-flex size-10 items-center justify-center rounded-full bg-foreground text-background"
+                href="#top"
+                title="Home"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                  class="size-5"
+                >
+                  <path
+                    d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"
+                  ></path></svg></a
+              ><button
+                type="button"
+                aria-label="Search portfolio"
+                class="inline-flex h-10 min-w-40 items-center justify-center gap-2 rounded-full border border-white/35 bg-white/10 px-5 text-sm font-medium text-foreground shadow-inner backdrop-blur-md"
+                title="Search portfolio"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1em"
+                  height="1em"
+                  fill="currentColor"
+                  viewBox="0 0 256 256"
+                  class="size-4"
+                >
+                  <path
+                    d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"
+                  ></path></svg
+                >Search
+              </button>
+            </div>
+          </div>
+        </div>
+        <main class="page-content flex-1">
+          <div class="space-y-12 pb-24 pt-0 sm:space-y-16 sm:pb-20 sm:pt-8">
+            <div class="mx-auto w-full max-w-(--portfolio-content-width) px-5 sm:px-0 pt-4 sm:pt-0">
+              <div class="animate-in-up-on-view flex flex-col gap-5">
+                <div class="corner-frame relative h-[calc(var(--grid-cell-size)*4)] overflow-visible">
+                  <div class="relative size-full overflow-hidden border border-foreground/15">
+                    <img
+                      alt="Chandu Gantasala header"
+                      class="object-cover"
+                      style="
+                        position: absolute;
+                        height: 100%;
+                        width: 100%;
+                        left: 0;
+                        top: 0;
+                        right: 0;
+                        bottom: 0;
+                        color: transparent;
+                      "
+                      src="assets/images/header.png"
+                    />
+                    <div class="absolute inset-0 bg-black/10"></div>
+                  </div>
+                </div>
+                <div class="min-w-0 text-right text-xs text-secondary -mt-3 self-end">
+                  <div class="space-y-1 leading-tight" id="tz">
+                    <p>
+                      <span class="uppercase tracking-wide">Your</span>
+                      <span class="font-semibold text-foreground">4:25:49 AM</span>
+                    </p>
+                    <p>
+                      <span class="uppercase tracking-wide">My</span>
+                      <span class="font-semibold text-foreground">9:55:49 AM</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="-mt-[calc(var(--grid-cell-size)*2)] flex items-end gap-4">
+                  <div class="relative z-30 shrink-0 rounded-full bg-background p-1">
+                    <div
+                      class="group relative size-24 shrink-0 cursor-pointer overflow-hidden rounded-full bg-blue-300 dark:bg-yellow-300"
+                    >
+                      <img
+                        alt="Chandu Gantasala profile"
+                        width="96"
+                        height="96"
+                        class="size-full rounded-full object-cover transition-opacity duration-300 group-hover:opacity-0"
+                        style="color: transparent"
+                        src="assets/images/profile.png"
+                      /><img
+                        alt="Chandu Gantasala smiling"
+                        width="96"
+                        height="96"
+                        class="absolute inset-0 size-full rounded-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                        style="color: transparent"
+                        src="assets/images/profile.png"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div class="min-w-0">
+                  <h1 class="flex items-center gap-2 text-3xl font-bold tracking-tight sm:text-4xl">
+                    Chandu Gantasala<svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="1em"
+                      height="1em"
+                      fill="currentColor"
+                      viewBox="0 0 256 256"
+                      class="size-6 shrink-0 text-[#1D9BF0] sm:size-7"
+                      aria-label="Verified"
+                    >
+                      <path
+                        d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-52.2,6.84-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"
+                      ></path>
+                    </svg>
+                  </h1>
+                  <div class="relative h-6 overflow-hidden" id="rotating">
+                    <p
+                      class="absolute inset-0 text-sm font-medium tracking-wide text-secondary transition-all duration-700 ease-in-out sm:text-base"
+                      style="opacity: 0; transform: translateY(14px); filter: blur(6px)"
+                    >
+                      Software Research Engineer
+                    </p>
+                    <p
+                      class="absolute inset-0 text-sm font-medium tracking-wide text-secondary transition-all duration-700 ease-in-out sm:text-base"
+                      style="opacity: 1; transform: translateY(0px); filter: blur(0px)"
+                    >
+                      Full Stack Developer
+                    </p>
+                    <p
+                      class="absolute inset-0 text-sm font-medium tracking-wide text-secondary transition-all duration-700 ease-in-out sm:text-base"
+                      style="opacity: 0; transform: translateY(14px); filter: blur(6px)"
+                    >
+                      UAV / GCS Engineer
+                    </p>
+                    <p
+                      class="absolute inset-0 text-sm font-medium tracking-wide text-secondary transition-all duration-700 ease-in-out sm:text-base"
+                      style="opacity: 0; transform: translateY(14px); filter: blur(6px)"
+                    >
+                      AI &amp; Automation Builder
+                    </p>
+                    <p
+                      class="absolute inset-0 text-sm font-medium tracking-wide text-secondary transition-all duration-700 ease-in-out sm:text-base"
+                      style="opacity: 0; transform: translateY(14px); filter: blur(6px)"
+                    >
+                      Problem Solver
+                    </p>
+                    <p
+                      class="absolute inset-0 text-sm font-medium tracking-wide text-secondary transition-all duration-700 ease-in-out sm:text-base"
+                      style="opacity: 0; transform: translateY(14px); filter: blur(6px)"
+                    >
+                      Always ready to learn new things
+                    </p>
+                  </div>
+                  <div class="mt-3 flex flex-wrap items-center gap-2">
+                    <a
+                      class="inline-flex items-center gap-1.5 rounded-full bg-foreground px-3.5 py-1.5 text-xs font-medium text-background transition-opacity hover:opacity-90 sm:text-sm"
+                      href="mailto:chandug3121@gmail.com"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="1em"
+                        height="1em"
+                        fill="currentColor"
+                        viewBox="0 0 256 256"
+                        class="size-3.5 sm:size-4"
+                      >
+                        <path
+                          d="M224,44H32A12,12,0,0,0,20,56V192a20,20,0,0,0,20,20H216a20,20,0,0,0,20-20V56A12,12,0,0,0,224,44ZM193.15,68,128,127.72,62.85,68ZM44,188V83.28l75.89,69.57a12,12,0,0,0,16.22,0L212,83.28V188Z"
+                        ></path></svg
+                      >Email me</a
+                    ><a
+                      class="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-muted sm:text-sm"
+                      href="assets/docs/resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="1em"
+                        height="1em"
+                        fill="currentColor"
+                        viewBox="0 0 256 256"
+                        class="size-3.5 sm:size-4"
+                      >
+                        <path
+                          d="M216.49,79.52l-56-56A12,12,0,0,0,152,20H56A20,20,0,0,0,36,40V216a20,20,0,0,0,20,20H200a20,20,0,0,0,20-20V88A12,12,0,0,0,216.49,79.52ZM160,57l23,23H160ZM60,212V44h76V92a12,12,0,0,0,12,12h48V212Zm112-80a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,132Zm0,40a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,172Z"
+                        ></path></svg
+                      >Resume</a
+                    >
+                  </div>
+                </div>
+                <p class="max-w-xl text-sm leading-relaxed text-secondary sm:text-base">
+                  Software Research Engineer building UAV mission-planning software, full-stack apps, and AI-powered
+                  automation.
+                </p>
+                <div class="flex flex-wrap gap-0.5">
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Mail"
+                    class="flex items-center gap-2 p-1 text-secondary transition-colors hover:text-foreground"
+                    data-state="closed"
+                    href="mailto:chandug3121@gmail.com"
+                    title="Mail"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="1em"
+                      height="1em"
+                      fill="currentColor"
+                      viewBox="0 0 256 256"
+                      class="size-5"
+                    >
+                      <path
+                        d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"
+                      ></path></svg></a
+                  ><a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Phone"
+                    class="flex items-center gap-2 p-1 text-secondary transition-colors hover:text-foreground"
+                    data-state="closed"
+                    href="tel:+918527223121"
+                    title="Phone"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="1em"
+                      height="1em"
+                      fill="currentColor"
+                      viewBox="0 0 256 256"
+                      class="size-5"
+                    >
+                      <path
+                        d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"
+                      ></path></svg></a
+                  ><a
+                    aria-label="Resume"
+                    class="flex items-center gap-2 p-1 text-secondary transition-colors hover:text-foreground"
+                    data-state="closed"
+                    href="assets/docs/resume.pdf"
+                    title="Resume"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="1em"
+                      height="1em"
+                      fill="currentColor"
+                      viewBox="0 0 256 256"
+                      class="size-5"
+                    >
+                      <path
+                        d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z"
+                      ></path></svg
+                  ></a>
+                </div>
+                <div class="max-w-full pt-1">
+                  <div
+                    draggable="false"
+                    class="relative overflow-hidden border border-black/15 bg-white/35 backdrop-blur-md ring-1 ring-white/20 dark:border-white/20 dark:bg-black/30 dark:ring-white/10 w-full p-3"
+                    style="
+                      border-radius: 14px;
+                      backdrop-filter: blur(18px) saturate(1.8) contrast(1.04);
+                      -webkit-backdrop-filter: blur(18px) saturate(1.8) contrast(1.04);
+                    "
+                  >
+                    <div class="flex h-full flex-col relative z-10">
+                      <div class="music-card-row flex items-center gap-3">
+                        <div class="relative flex h-[84px] w-[108px] shrink-0 items-center">
+                          <a
+                            href="https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group relative z-20 size-20 overflow-hidden rounded-full bg-black shadow-[0_10px_24px_rgba(0,0,0,0.18)] ring-1 ring-black/15 transition-transform hover:scale-[1.02] disabled:cursor-not-allowed"
+                            aria-label="Open Apocalypse on Spotify"
+                            title="Open Apocalypse on Spotify"
+                            ><img
+                              alt="Apocalypse vinyl record"
+                              class="rounded-full object-contain"
+                              style="
+                                position: absolute;
+                                height: 100%;
+                                width: 100%;
+                                left: 0;
+                                top: 0;
+                                right: 0;
+                                bottom: 0;
+                                color: transparent;
+                              "
+                              src="assets/images/apocalypse-vinyl-record.png"
+                          /></a>
+                          <div
+                            class="pointer-events-none absolute right-1 top-2 z-30 h-4 w-10 origin-right transition-transform duration-700 ease-out rotate-[18deg]"
+                          >
+                            <span
+                              class="absolute right-0 top-1/2 size-4 -translate-y-1/2 rounded-full bg-neutral-500 shadow-[0_2px_4px_rgba(0,0,0,0.25)]"
+                            ></span
+                            ><span
+                              class="absolute right-2 top-1/2 h-1 w-9 -translate-y-1/2 rounded-full bg-neutral-500 shadow-[0_2px_4px_rgba(0,0,0,0.18)]"
+                            ></span
+                            ><span
+                              class="absolute -left-0.5 top-1/2 size-2.5 -translate-y-1/2 rounded-full bg-[#1DB954] shadow-sm"
+                            ></span>
+                          </div>
+                        </div>
+                        <div class="min-w-0 flex-1">
+                          <p class="flex items-center gap-1.5 text-[10px] font-medium text-secondary">
+                            <span class="size-1.5 rounded-full bg-secondary/60"></span>Favorite
+                          </p>
+                          <a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="mt-0.5 block truncate text-sm font-semibold text-foreground hover:underline"
+                            href="https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
+                            >Apocalypse</a
+                          >
+                          <p class="truncate text-xs text-secondary">Cigarettes After Sex</p>
+                          <a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="mt-2 block truncate text-[10px] text-secondary underline-offset-2 hover:text-foreground hover:underline"
+                            href="https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
+                            >Last listened<!-- -->:
+                            <!-- -->Apocalypse · Cigarettes After Sex</a
+                          >
+                        </div>
+                        <div class="music-player">
+                          <a
+                            href="https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="music-player-toggle"
+                            aria-label="Open Apocalypse on Spotify"
+                            title="Open Apocalypse on Spotify"
+                            ><svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="1em"
+                              height="1em"
+                              fill="currentColor"
+                              viewBox="0 0 256 256"
+                              class="ml-0.5 size-4"
+                            >
+                              <path
+                                d="M240,128a15.74,15.74,0,0,1-7.6,13.51L88.32,229.65a16,16,0,0,1-16.2.3A15.86,15.86,0,0,1,64,216.13V39.87a15.86,15.86,0,0,1,8.12-13.82,16,16,0,0,1,16.2.3L232.4,114.49A15.74,15.74,0,0,1,240,128Z"
+                              ></path></svg
+                          ></a>
+                          <div class="music-player-waveform" aria-hidden="true">
+                            <span style="height: 28%; animation-delay: 0s; animation-duration: 0.65s"></span
+                            ><span style="height: 44%; animation-delay: -0.13s; animation-duration: 0.77s"></span
+                            ><span style="height: 56%; animation-delay: -0.26s; animation-duration: 0.89s"></span
+                            ><span style="height: 40%; animation-delay: -0.39s; animation-duration: 1.01s"></span
+                            ><span style="height: 24%; animation-delay: -0.52s; animation-duration: 1.13s"></span
+                            ><span style="height: 36%; animation-delay: -0.65s; animation-duration: 0.65s"></span
+                            ><span style="height: 22%; animation-delay: -0.78s; animation-duration: 0.77s"></span
+                            ><span style="height: 30%; animation-delay: -0.91s; animation-duration: 0.89s"></span
+                            ><span style="height: 58%; animation-delay: -1.04s; animation-duration: 1.01s"></span
+                            ><span style="height: 20%; animation-delay: -1.17s; animation-duration: 1.13s"></span
+                            ><span style="height: 26%; animation-delay: -1.3s; animation-duration: 0.65s"></span
+                            ><span
+                              style="height: 42%; animation-delay: -1.4300000000000002s; animation-duration: 0.77s"
+                            ></span
+                            ><span style="height: 48%; animation-delay: -1.56s; animation-duration: 0.89s"></span
+                            ><span style="height: 24%; animation-delay: -1.69s; animation-duration: 1.01s"></span
+                            ><span style="height: 34%; animation-delay: -1.82s; animation-duration: 1.13s"></span
+                            ><span
+                              style="height: 52%; animation-delay: -1.9500000000000002s; animation-duration: 0.65s"
+                            ></span
+                            ><span style="height: 38%; animation-delay: -2.08s; animation-duration: 0.77s"></span
+                            ><span style="height: 26%; animation-delay: -2.21s; animation-duration: 0.89s"></span
+                            ><span style="height: 30%; animation-delay: -2.34s; animation-duration: 1.01s"></span
+                            ><span style="height: 46%; animation-delay: -2.47s; animation-duration: 1.13s"></span
+                            ><span style="height: 54%; animation-delay: -2.6s; animation-duration: 0.65s"></span
+                            ><span style="height: 28%; animation-delay: -2.73s; animation-duration: 0.77s"></span
+                            ><span
+                              style="height: 40%; animation-delay: -2.8600000000000003s; animation-duration: 0.89s"
+                            ></span
+                            ><span style="height: 32%; animation-delay: -2.99s; animation-duration: 1.01s"></span
+                            ><span style="height: 22%; animation-delay: -3.12s; animation-duration: 1.13s"></span
+                            ><span style="height: 48%; animation-delay: -3.25s; animation-duration: 0.65s"></span
+                            ><span style="height: 18%; animation-delay: -3.38s; animation-duration: 0.77s"></span
+                            ><span
+                              style="height: 50%; animation-delay: -3.5100000000000002s; animation-duration: 0.89s"
+                            ></span
+                            ><span style="height: 56%; animation-delay: -3.64s; animation-duration: 1.01s"></span
+                            ><span style="height: 30%; animation-delay: -3.77s; animation-duration: 1.13s"></span
+                            ><span
+                              style="height: 22%; animation-delay: -3.9000000000000004s; animation-duration: 0.65s"
+                            ></span>
+                          </div>
+                          <span class="music-player-time" aria-hidden="true">0<!-- -->s</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="min-height: 160px">
+              <div class="mx-auto w-full max-w-(--portfolio-content-width) px-5 sm:px-0">
+                <div class="mb-4">
+                  <h2 class="font-bold text-xs uppercase tracking-[0.2em] text-secondary">Tech Stack</h2>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                  <button
+                    type="button"
+                    aria-label="Angular"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Angular"
+                  >
+                    <img
+                      alt="Angular"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/angular.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="TypeScript"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="TypeScript"
+                  >
+                    <img
+                      alt="TypeScript"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/typescript.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="JavaScript"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="JavaScript"
+                  >
+                    <img
+                      alt="JavaScript"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/javascript.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Python"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Python"
+                  >
+                    <img
+                      alt="Python"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/python.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Django"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Django"
+                  >
+                    <img
+                      alt="Django"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/django.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="FastAPI"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="FastAPI"
+                  >
+                    <img
+                      alt="FastAPI"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/fastapi.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Node.js"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Node.js"
+                  >
+                    <img
+                      alt="Node.js"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/nodejs.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Express"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Express"
+                  >
+                    <img
+                      alt="Express"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/express.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="C++"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="C++"
+                  >
+                    <img
+                      alt="C++"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/cpp.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Qt"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Qt"
+                  >
+                    <img
+                      alt="Qt"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/qt.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Docker"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Docker"
+                  >
+                    <img
+                      alt="Docker"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/docker.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Redis"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Redis"
+                  >
+                    <img
+                      alt="Redis"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/redis.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Celery"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Celery"
+                  >
+                    <img
+                      alt="Celery"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/celery.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="MongoDB"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="MongoDB"
+                  >
+                    <img
+                      alt="MongoDB"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/mongodb.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Snowflake"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Snowflake"
+                  >
+                    <img
+                      alt="Snowflake"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/snowflake.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="n8n"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="n8n"
+                  >
+                    <img
+                      alt="n8n"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/n8n.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Linux"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Linux"
+                  >
+                    <img
+                      alt="Linux"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/linux.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Bash"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Bash"
+                  >
+                    <img
+                      alt="Bash"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/bash.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Git"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Git"
+                  >
+                    <img
+                      alt="Git"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/git.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="GitHub"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="GitHub"
+                  >
+                    <img
+                      alt="GitHub"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/github.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="Bitbucket"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="Bitbucket"
+                  >
+                    <img
+                      alt="Bitbucket"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/bitbucket.svg"
+                      style=""
+                    /></button
+                  ><button
+                    type="button"
+                    aria-label="SonarQube"
+                    class="flex size-[52px] items-center justify-center rounded-xl border border-dashed border-border bg-card/60 transition-colors hover:border-foreground/25 hover:bg-card dark:border-border dark:bg-white/95 dark:hover:bg-white"
+                    data-state="closed"
+                    title="SonarQube"
+                  >
+                    <img
+                      alt="SonarQube"
+                      width="26"
+                      height="26"
+                      class="size-[26px] shrink-0"
+                      src="assets/images/icons/sonarqube.svg"
+                      style=""
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="mx-auto w-full max-w-(--portfolio-content-width) px-5 sm:px-0" id="experience">
+              <div class="mb-8">
+                <p class="text-sm text-secondary">Featured</p>
+                <h2 class="mt-1 text-3xl font-bold tracking-tight text-foreground">Experience</h2>
+              </div>
+              <div class="space-y-6">
+                <article class="animate-in-up-on-view py-7" style="animation-delay: 0.08s">
+                  <div class="grid gap-4 sm:grid-cols-[88px_minmax(0,1fr)_auto] sm:items-start">
+                    <a
+                      class="relative size-16 overflow-hidden rounded-xl bg-muted shadow-sm transition-transform hover:scale-[1.02]"
+                      href="#experience"
+                      ><img
+                        alt=""
+                        class="object-cover"
+                        style="
+                          position: absolute;
+                          height: 100%;
+                          width: 100%;
+                          left: 0;
+                          top: 0;
+                          right: 0;
+                          bottom: 0;
+                          color: transparent;
+                        "
+                        src="assets/images/raphe-logo.png"
+                    /></a>
+                    <div class="min-w-0">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <a
+                          class="text-2xl font-bold tracking-tight text-foreground transition-colors hover:text-secondary"
+                          href="#experience"
+                          >Raphe mPhibr</a
+                        >
+                      </div>
+                      <p class="mt-1 text-xl text-foreground">Software Research Engineer · Mission Planning</p>
+                    </div>
+                    <div class="text-left text-base text-secondary sm:min-w-[190px] sm:text-right sm:text-lg">
+                      <p>June 2026 – Present</p>
+                      <p class="mt-1">Noida, India</p>
+                    </div>
+                  </div>
+                  <div class="mt-8">
+                    <h3 class="text-xl font-bold tracking-tight text-foreground">Technologies</h3>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                      <span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/cpp.svg"
+                        />C++</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/qt.svg"
+                        />Qt</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        >QGroundControl</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        >ArduPilot</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        >MAVLink</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/python.svg"
+                        />Python</span
+                      >
+                    </div>
+                  </div>
+                  <ul class="mt-6 space-y-2 text-lg leading-relaxed text-secondary">
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Integrated a long-range communication module into the Ground Control System, enabling UAV
+                        communication at distances of up to 140 km.</span
+                      >
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span>Integrated strobe light and NavSight into the Ground Control System.</span>
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Contributing to QGroundControl-based ground control station development using C++, Qt/QML, and
+                        Python for supporting tools and scripting.</span
+                      >
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Working with ArduPilot and MAVLink for mission planning, telemetry, and vehicle communication,
+                        validated through SITL simulation.</span
+                      >
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Authored RF communication documentation covering FHSS, RSSI, PER, antenna tracking, and
+                        line-of-sight considerations.</span
+                      >
+                    </li>
+                  </ul>
+                </article>
+                <article class="animate-in-up-on-view py-7" style="animation-delay: 0.16s">
+                  <div class="grid gap-4 sm:grid-cols-[88px_minmax(0,1fr)_auto] sm:items-start">
+                    <a
+                      class="relative size-16 overflow-hidden rounded-xl bg-muted shadow-sm transition-transform hover:scale-[1.02]"
+                      href="#experience"
+                      ><img
+                        alt=""
+                        class="object-cover"
+                        style="
+                          position: absolute;
+                          height: 100%;
+                          width: 100%;
+                          left: 0;
+                          top: 0;
+                          right: 0;
+                          bottom: 0;
+                          color: transparent;
+                        "
+                        src="assets/images/cognizant-logo.png"
+                    /></a>
+                    <div class="min-w-0">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <a
+                          class="text-2xl font-bold tracking-tight text-foreground transition-colors hover:text-secondary"
+                          href="#experience"
+                          >Cognizant</a
+                        >
+                      </div>
+                      <p class="mt-1 text-xl text-foreground">Full-Stack Developer · Xerox Quick Resolve Tool</p>
+                    </div>
+                    <div class="text-left text-base text-secondary sm:min-w-[190px] sm:text-right sm:text-lg">
+                      <p>February 2024 – June 2026</p>
+                      <p class="mt-1">Bangalore, India</p>
+                    </div>
+                  </div>
+                  <div class="mt-8">
+                    <h3 class="text-xl font-bold tracking-tight text-foreground">Technologies</h3>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                      <span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/angular.svg"
+                        />Angular</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/typescript.svg"
+                        />TypeScript</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/django.svg"
+                        />Django</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        ><img
+                          alt=""
+                          width="16"
+                          height="16"
+                          class="size-4 shrink-0"
+                          style=""
+                          src="assets/images/icons/python.svg"
+                        />Python</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        >Azure</span
+                      ><span
+                        class="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background/70 px-3 py-1.5 text-sm font-semibold text-foreground shadow-sm"
+                        >OAuth2</span
+                      >
+                    </div>
+                  </div>
+                  <ul class="mt-6 space-y-2 text-lg leading-relaxed text-secondary">
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Built an AI-powered chatbot with Angular and TypeScript on Azure Function Apps APIs, reducing
+                        resolution time for machine error codes by 60%.</span
+                      >
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Developed full-stack features with an Angular frontend and Django backend for a machine fault
+                        prediction and diagnostics platform.</span
+                      >
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Cut API response time from 30s to under 5s through connection pooling and query
+                        improvements.</span
+                      >
+                    </li>
+                    <li class="flex gap-2">
+                      <span class="mt-[0.65em] size-1.5 shrink-0 bg-secondary/70"></span
+                      ><span
+                        >Implemented Azure AD B2C with OAuth2 and led debugging across 50+ user acceptance testing
+                        scenarios.</span
+                      >
+                    </li>
+                  </ul>
+                </article>
+              </div>
+              <div class="mt-10 flex justify-center">
+                <a
+                  class="rounded-lg border border-border bg-card px-5 py-2 text-sm font-medium shadow-sm transition-colors hover:bg-muted"
+                  href="#experience"
+                  >Show all work experiences</a
+                >
+              </div>
+            </div>
+            <div class="mx-auto w-full max-w-(--portfolio-content-width) px-5 sm:px-0" id="projects">
+              <div class="mb-8 flex items-end justify-between gap-4">
+                <div>
+                  <p class="text-sm text-secondary">Featured</p>
+                  <h2 class="mt-1 text-3xl font-bold tracking-tight text-foreground">Projects</h2>
+                </div>
+              </div>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div
+                  draggable="false"
+                  class="relative overflow-hidden border border-black/15 bg-white/35 backdrop-blur-md ring-1 ring-white/20 dark:border-white/20 dark:bg-black/30 dark:ring-white/10 animate-in-up-on-view group flex min-w-0 flex-col"
+                  style="
+                    border-radius: 18px;
+                    backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+                    -webkit-backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+                    animation-delay: 0s;
+                  "
+                >
+                  <div class="relative z-10 flex h-full flex-col">
+                    <div
+                      class="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-muted sm:aspect-[16/11]"
+                    >
+                      <img
+                        alt="LyriX cover"
+                        class="object-cover object-top transition-transform duration-500 group-hover:scale-[1.035]"
+                        style="
+                          position: absolute;
+                          height: 100%;
+                          width: 100%;
+                          left: 0;
+                          top: 0;
+                          right: 0;
+                          bottom: 0;
+                          color: transparent;
+                        "
+                        src="assets/images/lyrix-cover.png"
+                      />
+                    </div>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-start justify-between gap-3">
+                        <a
+                          class="min-w-0 text-xl font-bold tracking-tight transition-colors hover:text-secondary"
+                          href="#projects"
+                          >LyriX</a
+                        >
+                        <div class="flex shrink-0 items-center gap-1.5"></div>
+                      </div>
+                      <p class="mt-4 flex-1 text-base leading-relaxed text-secondary">
+                        AI music editing platform: extract a song from YouTube, edit its lyrics in real time, and
+                        regenerate vocals that keep the original voice.
+                      </p>
+                      <div class="mt-6">
+                        <p class="text-sm font-medium text-secondary">Technologies</p>
+                        <div class="mt-3 flex items-end justify-between gap-3">
+                          <div class="flex min-w-0 flex-wrap gap-2">
+                            <div
+                              title="Python"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Python"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/python.svg"
+                              />
+                            </div>
+                            <div
+                              title="Django"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Django"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/django.svg"
+                              />
+                            </div>
+                            <div
+                              title="Celery"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Celery"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/celery.svg"
+                              />
+                            </div>
+                            <div
+                              title="Redis"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Redis"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/redis.svg"
+                              />
+                            </div>
+                            <div
+                              title="Docker"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Docker"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/docker.svg"
+                              />
+                            </div>
+                          </div>
+                          <a
+                            class="inline-flex shrink-0 items-center gap-2 rounded-lg border border-border px-2.5 py-1.5 text-xs font-medium text-secondary transition-colors hover:bg-muted hover:text-foreground"
+                            href="#projects"
+                            >View Details<svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="1em"
+                              height="1em"
+                              fill="currentColor"
+                              viewBox="0 0 256 256"
+                              class="size-3.5"
+                            >
+                              <path
+                                d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"
+                              ></path></svg
+                          ></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  draggable="false"
+                  class="relative overflow-hidden border border-black/15 bg-white/35 backdrop-blur-md ring-1 ring-white/20 dark:border-white/20 dark:bg-black/30 dark:ring-white/10 animate-in-up-on-view group flex min-w-0 flex-col"
+                  style="
+                    border-radius: 18px;
+                    backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+                    -webkit-backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+                    animation-delay: 0.05s;
+                  "
+                >
+                  <div class="relative z-10 flex h-full flex-col">
+                    <div
+                      class="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-muted sm:aspect-[16/11]"
+                    >
+                      <img
+                        alt="NiftyBot cover"
+                        class="object-cover object-top transition-transform duration-500 group-hover:scale-[1.035]"
+                        style="
+                          position: absolute;
+                          height: 100%;
+                          width: 100%;
+                          left: 0;
+                          top: 0;
+                          right: 0;
+                          bottom: 0;
+                          color: transparent;
+                        "
+                        src="assets/images/niftybot-cover.png"
+                      />
+                    </div>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-start justify-between gap-3">
+                        <a
+                          class="min-w-0 text-xl font-bold tracking-tight transition-colors hover:text-secondary"
+                          href="#projects"
+                          >NiftyBot</a
+                        >
+                        <div class="flex shrink-0 items-center gap-1.5"></div>
+                      </div>
+                      <p class="mt-4 flex-1 text-base leading-relaxed text-secondary">
+                        Algorithmic trading platform for Indian markets with a multi-strategy engine, real-time
+                        WebSocket market data, and automated risk management.
+                      </p>
+                      <div class="mt-6">
+                        <p class="text-sm font-medium text-secondary">Technologies</p>
+                        <div class="mt-3 flex items-end justify-between gap-3">
+                          <div class="flex min-w-0 flex-wrap gap-2">
+                            <div
+                              title="Python"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Python"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/python.svg"
+                              />
+                            </div>
+                            <div
+                              title="FastAPI"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="FastAPI"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/fastapi.svg"
+                              />
+                            </div>
+                            <div
+                              title="Angular"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="Angular"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/angular.svg"
+                              />
+                            </div>
+                            <div
+                              title="TypeScript"
+                              class="flex size-7 items-center justify-center rounded-md bg-background/70 shadow-sm ring-1 ring-border/60 dark:bg-white/95"
+                            >
+                              <img
+                                alt="TypeScript"
+                                width="16"
+                                height="16"
+                                class="size-4"
+                                style=""
+                                src="assets/images/icons/typescript.svg"
+                              />
+                            </div>
+                          </div>
+                          <a
+                            class="inline-flex shrink-0 items-center gap-2 rounded-lg border border-border px-2.5 py-1.5 text-xs font-medium text-secondary transition-colors hover:bg-muted hover:text-foreground"
+                            href="#projects"
+                            >View Details<svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="1em"
+                              height="1em"
+                              fill="currentColor"
+                              viewBox="0 0 256 256"
+                              class="size-3.5"
+                            >
+                              <path
+                                d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"
+                              ></path></svg
+                          ></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-10 flex justify-center">
+                <a
+                  class="rounded-lg border border-border bg-card px-5 py-2 text-sm font-medium shadow-sm transition-colors hover:bg-muted"
+                  href="#projects"
+                  >Show all projects</a
+                >
+              </div>
+            </div>
+            <!--$--><!--/$-->
+            <div class="mx-auto w-full max-w-(--portfolio-content-width) px-5 sm:px-0">
+              <div
+                draggable="false"
+                class="relative overflow-hidden border border-black/15 bg-white/35 backdrop-blur-md ring-1 ring-white/20 dark:border-white/20 dark:bg-black/30 dark:ring-white/10 animate-in-up-on-view"
+                style="
+                  border-radius: 18px;
+                  backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+                  -webkit-backdrop-filter: blur(28px) saturate(1.8) contrast(1.04);
+                "
+              >
+                <div class="relative z-10 flex h-full flex-col">
+                  <div class="grid sm:grid-cols-[1fr_auto]">
+                    <div class="border-b border-border p-5 sm:border-b-0 sm:border-r">
+                      <span class="text-5xl leading-none text-muted-foreground sm:text-6xl">“</span>
+                      <p class="mt-2 text-sm leading-relaxed text-foreground/90 sm:text-base">
+                        You have a right to perform your prescribed duty, but you are not entitled to the fruits of
+                        action.
+                      </p>
+                      <p class="mt-3 text-right text-sm text-muted-foreground">
+                        —
+                        <!-- -->Bhagavad Gita 2.47
+                      </p>
+                    </div>
+                    <div class="flex min-w-[200px] items-center justify-center p-5 text-center">
+                      <p class="text-sm text-muted-foreground sm:text-base" id="visitor">Thanks for visiting.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--$--><!--/$-->
+        </main>
+        <footer class="border-t border-border/60">
+          <div
+            class="mx-auto w-full max-w-(--portfolio-content-width) px-5 sm:px-0 flex flex-col items-center gap-6 py-8 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <div class="text-center font-mono text-sm text-secondary sm:text-left">
+              <p>
+                ©
+                <!-- -->2026<!-- -->
+                <!-- -->Chandu Gantasala
+              </p>
+              <p class="mt-1">Built with love, late nights, chai</p>
+            </div>
+            <div class="flex flex-col items-center gap-4 sm:flex-row sm:gap-6">
+              <div class="flex items-center gap-2"></div>
+            </div>
+          </div>
+        </footer>
+        <div
+          class="pointer-events-none fixed inset-x-0 bottom-0 z-10 h-[60px] bg-gradient-to-t from-background/80 to-transparent [mask-image:linear-gradient(to_top,black_50%,transparent)]"
+        ></div>
+      </div>
+    </div>
+    <div id="cmdk" hidden class="fixed inset-0 z-50 flex items-start justify-center p-4 pt-[15vh]">
+      <div data-close class="fixed inset-0 bg-black/50 backdrop-blur-sm"></div>
+      <div class="relative w-full max-w-lg overflow-hidden rounded-2xl border border-border bg-card shadow-2xl">
+        <div class="flex items-center gap-3 border-b border-border px-4">
+          <svg class="size-4 shrink-0 text-muted-foreground" viewBox="0 0 256 256" fill="currentColor">
+            <path
+              d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+            />
+          </svg>
+          <input
+            id="cmdk-input"
+            placeholder="Search pages and links..."
+            class="h-12 flex-1 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
+            autocomplete="off"
+          />
+          <button
+            type="button"
+            data-close
+            aria-label="Close search"
+            class="inline-flex size-8 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            <svg class="size-4" viewBox="0 0 256 256" fill="currentColor">
+              <path
+                d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"
+              />
+            </svg>
+          </button>
+        </div>
+        <div id="cmdk-list" class="max-h-80 overflow-y-auto p-2"></div>
+      </div>
+    </div>
+    <div
+      id="resume-modal"
+      hidden
+      class="fixed inset-0 z-50 flex items-start justify-center p-3 pt-[6vh] sm:p-4 sm:pt-[6vh]"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Resume"
+    >
+      <div data-rclose class="fixed inset-0 bg-black/50 backdrop-blur-sm"></div>
+      <div
+        class="relative flex max-h-[88vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-2xl"
+      >
+        <div class="flex items-center justify-between gap-3 border-b border-border px-4 py-3">
+          <p class="text-sm font-semibold">Resume</p>
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              id="resume-dl"
+              class="inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-medium transition-colors hover:bg-muted sm:text-sm"
+            >
+              Download PDF
+            </button>
+            <button
+              type="button"
+              data-rclose
+              aria-label="Close resume"
+              class="inline-flex size-8 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+            >
+              <svg class="size-4" viewBox="0 0 256 256" fill="currentColor">
+                <path
+                  d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <p id="resume-msg" hidden class="border-b border-border px-4 py-2 text-xs text-secondary"></p>
+        <div class="rv overflow-y-auto px-5 py-6 sm:px-10 sm:py-8">
+          <h2 class="rv-name">Chandu Gantasala</h2>
+          <p class="rv-sub">
+            Software Research Engineer - Full-Stack Development, AI &amp; Automation | Mission Planning
+          </p>
+          <p class="rv-contact">+91-8527223121 • chandug3121@gmail.com • Noida, India</p>
+          <h3 class="rv-h">Professional Summary</h3>
+          <p>
+            Software Research Engineer with 3+ years of experience specializing in full-stack development, Python-based
+            automation, and AI integration, along with current experience in C++/Qt embedded systems for UAV mission
+            planning. Proven expertise in building full-stack applications, intelligent automation systems, chatbots,
+            and AI-powered tools using Angular, TypeScript, Django, and FastAPI. Strong background in API development
+            and real-time data processing with hands-on experience in Docker, Redis, Celery, and WebSocket
+            architectures. Currently working on ground control station development with QGroundControl, ArduPilot, and
+            MAVLink, including integration of a long-range UAV communication module (up to 140 km). Passionate about
+            leveraging AI and GenAI to improve productivity, streamline workflows, and solve complex technical
+            challenges.
+          </p>
+          <h3 class="rv-h">Core Competencies</h3>
+          <ul>
+            <li>
+              Full-Stack Development: Angular, TypeScript, Django, FastAPI | Frontend and backend API design and
+              optimization.
+            </li>
+            <li>AI &amp; Automation: Agentic AI, n8n workflows, LLM integration, RAG systems, chatbot development.</li>
+            <li>DevOps &amp; Tools: Docker, Redis, Celery, Git/GitHub, Azure, Linux, Bash scripting.</li>
+            <li>Real-time Systems: WebSockets, async task processing, event-driven architectures.</li>
+            <li>API Technologies: REST APIs, OAuth2, Azure AD B2C, API integration and design.</li>
+            <li>UAV &amp; Embedded Systems: C++, Qt/QML, QGroundControl, ArduPilot, MAVLink, SITL simulation.</li>
+          </ul>
+          <h3 class="rv-h">Technical Skills</h3>
+          <p>
+            <strong>Programming &amp; Frameworks:</strong> Angular, TypeScript, JavaScript, Node.js, Express.js, Python
+            (Django, FastAPI), C++, Qt/QML.
+          </p>
+          <p>
+            <strong>AI &amp; Machine Learning:</strong> Agentic AI, LLM integration, RAG systems, n8n automation, GenAI
+            productivity tools, chatbot frameworks, AI-powered workflow automation.
+          </p>
+          <p>
+            <strong>UAV / GCS Systems:</strong> QGroundControl, ArduPilot, MAVLink protocol, SITL simulation, RF
+            communication concepts (FHSS, RSSI, PER, antenna tracking), Python-based tooling and scripting.
+          </p>
+          <p>
+            <strong>Automation &amp; Infrastructure:</strong> Celery task queues, Redis caching, Docker
+            containerization, CI/CD pipelines.
+          </p>
+          <p>
+            <strong>APIs &amp; Protocols:</strong> REST APIs, WebSocket, OAuth2, Azure AD B2C, API design and
+            integration, real-time data streaming.
+          </p>
+          <p><strong>Databases:</strong> MongoDB, SQL, Snowflake.</p>
+          <p>
+            <strong>DevOps &amp; Tools:</strong> Docker, Git/GitHub/Bitbucket, Azure Cloud, Linux, Bash scripting,
+            SonarQube.
+          </p>
+          <h3 class="rv-h">Professional Experience</h3>
+          <p><strong>Raphe mPhibr Private Limited</strong> | Noida, India</p>
+          <p><em>Software Research Engineer, Mission Planning Team | June 2026 - Present</em></p>
+          <ul>
+            <li>
+              Integrated a long-range communication module into the Ground Control System, enabling UAV communication at
+              distances of up to 140 km.
+            </li>
+            <li>Integrated strobe light and NavSight into the Ground Control System.</li>
+            <li>
+              Contributing to QGroundControl-based ground control station development for UAV systems using C++, Qt/QML,
+              and Python for supporting tools and scripting.
+            </li>
+            <li>
+              Working with ArduPilot and MAVLink protocols for mission planning, telemetry, and vehicle communication,
+              validated through SITL simulation.
+            </li>
+            <li>
+              Authored RF communication documentation for the mission planning team covering FHSS, RSSI, PER, antenna
+              tracking, and line-of-sight considerations.
+            </li>
+          </ul>
+          <p><strong>Cognizant Technology Solutions</strong> | Bangalore, India</p>
+          <p><em>Full-Stack Developer (Xerox Quick Resolve Tool) | February 2024 - June 2026</em></p>
+          <ul>
+            <li>
+              Built AI-powered chatbot using Angular and TypeScript integrated with Azure Function Apps APIs to automate
+              technical support, reducing resolution time for machine error codes by 60%.
+            </li>
+            <li>
+              Developed full-stack features using Angular frontend and Django (Python) backend for machine fault
+              prediction and diagnostics platform.
+            </li>
+            <li>
+              Optimized backend performance through connection pooling and query improvements, reducing API response
+              time from 30s to under 5s (80% improvement).
+            </li>
+            <li>
+              Implemented enterprise authentication using Azure AD B2C with OAuth2, securing the entire application and
+              streamlining partner onboarding and led debugging and issue resolution across 50+ user acceptance testing
+              scenarios, improving application stability and client satisfaction.
+            </li>
+          </ul>
+          <p><strong>Gestset AI</strong> | Chennai, India</p>
+          <p><em>AI Workflow Automation Intern</em></p>
+          <ul>
+            <li>
+              Gained hands-on experience in Agentic AI concepts, building autonomous workflows for decision-making and
+              task execution using AI agents.
+            </li>
+            <li>
+              Developed and automated business workflows using n8n platform, integrating APIs and AI services to
+              streamline processes and improve productivity.
+            </li>
+          </ul>
+          <h3 class="rv-h">Key Projects</h3>
+          <p><strong>LyriX - AI-Powered Music Editing Platform</strong></p>
+          <p>
+            <em
+              >Full-stack AI application enabling YouTube song extraction, real-time lyric editing, and voice-preserving
+              regeneration using advanced ML models.</em
+            >
+          </p>
+          <ul>
+            <li>
+              Architected end-to-end Python audio processing pipeline integrating yt-dlp, Demucs (vocal separation),
+              WhisperX (transcription), and Coqui TTS (voice synthesis).
+            </li>
+            <li>
+              Built real-time async architecture using Django Channels (WebSockets), Celery task queues, and Redis for
+              live progress tracking and background processing.
+            </li>
+            <li>
+              Implemented voice-preserving AI lyric replacement maintaining original vocal characteristics while
+              modifying lyrics, showcasing advanced AI integration skills.
+            </li>
+            <li>
+              Containerized entire application using Docker with Redis-based task orchestration, ensuring scalability
+              and production-ready deployment.
+            </li>
+          </ul>
+          <p><strong>NiftyBot - Algorithmic Trading Platform</strong></p>
+          <p>
+            <em
+              >Production-grade automated trading system for Indian markets (Nifty 50, ETFs, stocks) with multi-strategy
+              architecture, real-time data streaming, and risk management.</em
+            >
+          </p>
+          <ul>
+            <li>
+              Developed Python-based trading bot with custom strategy engine combining RSI+VWAP, CVD divergence, and ORB
+              (Opening Range Breakout) indicators with dynamic capital reallocation.
+            </li>
+            <li>
+              Engineered scalable FastAPI backend with asynchronous non-blocking trading loop and bidirectional
+              WebSocket architecture for real-time NSE/BSE market data streaming.
+            </li>
+            <li>
+              Built Angular dashboard with WebSocket-based live updates for price ticks, portfolio P&amp;L tracking,
+              trade history, and system status monitoring.
+            </li>
+            <li>
+              Implemented automated risk management with stop-loss, take-profit triggers, and manual override controls
+              using 2-of-3 consensus model for high-confidence signal generation.
+            </li>
+          </ul>
+          <h3 class="rv-h">Education</h3>
+          <p><strong>Scaler Academy</strong> | Full-Stack Engineering | April 2023 - June 2024</p>
+          <p>
+            <strong>Andhra University</strong> | Bachelor of Technology in Electronics and Communication Engineering |
+            CGPA: 7.70/10
+          </p>
+          <ul>
+            <li>Secured 1195th Rank in EAMCET (Government of Andhra Pradesh).</li>
+          </ul>
+          <h3 class="rv-h">Key Achievements</h3>
+          <ul>
+            <li>Finalist in AI Agentic Day Hackathon, selected among 57,000+ participants nationwide.</li>
+            <li>
+              Solved 700+ Data Structures &amp; Algorithms questions demonstrating strong problem-solving capabilities.
+            </li>
+            <li>
+              Reduced API response time by 83% through backend optimization, demonstrating performance engineering
+              expertise.
+            </li>
+            <li>
+              Built multiple production-grade AI-powered applications showcasing end-to-end development and deployment
+              skills.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div
+      id="more-menu"
+      hidden
+      class="absolute z-50 min-w-[10rem] rounded-xl border border-border bg-card p-1.5 shadow-lg"
+    ></div>
+    <!-- ================= SCRIPTS ================= -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/drones.js" data-spawn-x="40" data-spawn-y="28"></script>
+    <script src="assets/js/effects.js"></script>
+  </body>
+</html>

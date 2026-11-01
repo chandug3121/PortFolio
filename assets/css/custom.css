@@ -1,0 +1,64 @@
+/* Site-specific overrides */
+html {
+  scroll-padding-top: 64px;
+}
+
+/* Resume modal */
+.rv {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--secondary);
+}
+.rv .rv-name {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+  margin: 0;
+}
+.rv .rv-sub {
+  margin: 0.25rem 0 0;
+  color: var(--foreground);
+  font-weight: 500;
+}
+.rv .rv-contact {
+  margin: 0.25rem 0 0;
+  font-size: 13px;
+}
+.rv .rv-h {
+  margin: 1.6rem 0 0.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--foreground);
+}
+.rv p {
+  margin: 0.45rem 0;
+}
+.rv strong {
+  color: var(--foreground);
+  font-weight: 600;
+}
+.rv em {
+  font-style: normal;
+  color: var(--secondary);
+}
+.rv ul {
+  margin: 0.35rem 0 0.8rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+.rv li {
+  margin: 0.25rem 0;
+}
+body:has(#resume-modal:not([hidden])) .cg-drone,
+body:has(#cmdk:not([hidden])) .cg-drone {
+  opacity: 0;
+  pointer-events: none;
+}
+.rv li::marker {
+  color: color-mix(in srgb, var(--foreground) 45%, transparent);
+}
