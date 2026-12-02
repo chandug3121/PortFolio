@@ -102,6 +102,7 @@
     ["Resume", "assets/docs/resume.pdf"],
     ["Achievements", "#achievements"],
     ["GitHub", "https://github.com/chandug3121"],
+    ["LinkedIn", "https://www.linkedin.com/in/chandu-gantasala"],
     ["Email", "mailto:chandug3121@gmail.com"],
   ];
   var dlg = document.getElementById("cmdk"),
@@ -201,6 +202,7 @@
       ["Resume", "assets/docs/resume.pdf"],
       ["Achievements", "#achievements"],
       ["GitHub", "https://github.com/chandug3121"],
+      ["LinkedIn", "https://www.linkedin.com/in/chandu-gantasala"],
     ]
       .map(function (x) {
         return (
