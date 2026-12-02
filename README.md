@@ -32,7 +32,12 @@ python3 -m http.server 8000     # or: npx serve .
 
 ## Deploy
 
-Upload the folder as-is to GitHub Pages, Netlify, Vercel (static) or any web host.
+Pushes to `main` deploy to GitHub Pages through `.github/workflows/pages.yml`.
+One-time setup: in the repo go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+The site is then served at https://chandug3121.github.io/PortFolio/.
+
+If you move to a custom domain, update the `canonical`, `og:url` and `og:image` URLs in the
+`<head>` of `index.html`.
 
 ## Notes
 
@@ -41,4 +46,6 @@ Upload the folder as-is to GitHub Pages, Netlify, Vercel (static) or any web hos
 - **Resume download** falls back to a normal browser download when not running as an artifact.
 - `tailwind.css` is a compiled build. Put style tweaks in `custom.css`, or set up Tailwind v4
   and regenerate it from `index.html`.
-- Edit content (text, links, projects) directly in `index.html`.
+- Edit content (text, links, projects) directly in `index.html`. Project details shown by
+  "View Details" live in the `<template id="pd-…">` blocks near the end of `index.html`.
+- `og-image.jpg` is the preview card shown when the link is shared.
