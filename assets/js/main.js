@@ -96,11 +96,13 @@
   // command palette
   var items = [
     ["Home", "#top"],
-    ["About", "#top"],
+    ["About", "#about"],
     ["Projects", "#projects"],
     ["Work", "#experience"],
     ["Resume", "assets/docs/resume.pdf"],
-    ["Achievements", "#experience"],
+    ["Achievements", "#achievements"],
+    ["GitHub", "https://github.com/chandug3121"],
+    ["LinkedIn", "https://www.linkedin.com/in/chandu-gantasala"],
     ["Email", "mailto:chandug3121@gmail.com"],
   ];
   var dlg = document.getElementById("cmdk"),
@@ -198,7 +200,9 @@
     mm.innerHTML = [
       ["Work", "#experience"],
       ["Resume", "assets/docs/resume.pdf"],
-      ["Achievements", "#experience"],
+      ["Achievements", "#achievements"],
+      ["GitHub", "https://github.com/chandug3121"],
+      ["LinkedIn", "https://www.linkedin.com/in/chandu-gantasala"],
     ]
       .map(function (x) {
         return (
@@ -231,6 +235,49 @@
       mm.hidden = true;
     });
   }
+
+  // "Show all work experiences" toggle
+  var et = document.getElementById("exp-toggle"),
+    em = document.getElementById("exp-more");
+  if (et && em)
+    et.addEventListener("click", function () {
+      var open = em.hidden;
+      em.hidden = !open;
+      et.setAttribute("aria-expanded", String(open));
+      et.textContent = open ? "Show fewer" : "Show all work experiences";
+    });
+
+  // project details modal (content lives in <template id="pd-KEY">)
+  var pm = document.getElementById("project-modal"),
+    pb = document.getElementById("pd-body"),
+    lastFocus = null;
+  function openProject(key) {
+    var t = document.getElementById("pd-" + key);
+    if (!t || !pm) return;
+    lastFocus = document.activeElement;
+    pb.innerHTML = "";
+    pb.appendChild(t.content.cloneNode(true));
+    pm.hidden = false;
+    pb.scrollTop = 0;
+    var x = pm.querySelector("button[data-pclose]");
+    if (x) x.focus();
+  }
+  function closeProject() {
+    if (!pm || pm.hidden) return;
+    pm.hidden = true;
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-project]");
+    if (b) openProject(b.getAttribute("data-project"));
+  });
+  if (pm)
+    pm.addEventListener("click", function (e) {
+      if (e.target.closest("[data-pclose]")) closeProject();
+    });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeProject();
+  });
 
   // visitor counter (shared artifact database; counts once per browser session)
   (async function () {

@@ -257,17 +257,17 @@
       .querySelectorAll("a.rounded-full, a.rounded-lg.border, button.rounded-lg.border")
       .forEach((a) => a.classList.add("fx-lift"));
     main.querySelectorAll("a[aria-label].p-1, a.size-9, a.size-10").forEach((a) => a.classList.add("fx-icon"));
-    main.querySelectorAll("a.size-16").forEach((a) => a.classList.add("fx-logo"));
+    main.querySelectorAll("article .size-16").forEach((a) => a.classList.add("fx-logo"));
 
     main.querySelectorAll("h2").forEach((h) => reveal(h, 0));
-    main.querySelectorAll("button.border-dashed").forEach((b, i) => reveal(b, Math.min(i, 24) * 0.035, "fx-tech"));
+    main.querySelectorAll(".tech-chip").forEach((b, i) => reveal(b, Math.min(i, 24) * 0.03, "fx-tech"));
     main.querySelectorAll("article").forEach((a) => {
       reveal(a, 0);
       a.querySelectorAll("ul > li").forEach((li, i) => reveal(li, 0.15 + Math.min(i, 8) * 0.07, "fx-li"));
       a.querySelectorAll(".flex-wrap > span").forEach((s, i) => reveal(s, 0.1 + Math.min(i, 10) * 0.04, "fx-tech"));
     });
 
-    [...main.querySelectorAll("a")]
+    [...main.querySelectorAll("a, button")]
       .filter((a) => a.textContent.trim().startsWith("View Details"))
       .forEach((a, i) => {
         const card = a.closest(".group");
