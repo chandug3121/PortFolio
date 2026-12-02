@@ -32,9 +32,8 @@ python3 -m http.server 8000     # or: npx serve .
 
 ## Deploy
 
-Pushes to `main` deploy to GitHub Pages through `.github/workflows/pages.yml`.
-One-time setup: in the repo go to **Settings → Pages** and set **Source** to **GitHub Actions**.
-The site is then served at https://chandug3121.github.io/PortFolio/.
+The site is hosted on Netlify (https://chandugantasala3121.netlify.app/). Pushes to `main`
+deploy automatically, and every pull request gets a deploy preview.
 
 If you move to a custom domain, update the `canonical`, `og:url` and `og:image` URLs in the
 `<head>` of `index.html`.
